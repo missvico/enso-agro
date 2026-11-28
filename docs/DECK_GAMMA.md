@@ -1,6 +1,6 @@
 # El Niño anticipa el rendimiento agrícola pampeano antes de la siembra
 TP Data Mining de Series Temporales · MEDyDC, FCEyN-UBA
-Victoria, Guillermo, Ramiro y Facundo San Martino · Noviembre 2026
+Victoria Di Liscia, Guillermo Piazza, Ramiro Santamaría y Facundo San Martino · Noviembre 2026
 
 *[Insertar gráfico: figures/deck/01_oni.png] · layout: portada minimalista con gráfico de fondo*
 
